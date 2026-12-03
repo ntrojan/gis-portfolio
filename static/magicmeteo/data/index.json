@@ -1,27 +1,7 @@
 {
-  "updated_utc": "2026-12-02T09:36:58.641918+00:00",
+  "updated_utc": "2026-12-03T14:00:35.341794+00:00",
   "hour_step": 6,
   "timesteps": [
-    {
-      "file": "weather_202612020000.geojson",
-      "forecast_time_iso": "2026-12-02T00:00",
-      "forecast_time_str": "202612020000"
-    },
-    {
-      "file": "weather_202612020600.geojson",
-      "forecast_time_iso": "2026-12-02T06:00",
-      "forecast_time_str": "202612020600"
-    },
-    {
-      "file": "weather_202612021200.geojson",
-      "forecast_time_iso": "2026-12-02T12:00",
-      "forecast_time_str": "202612021200"
-    },
-    {
-      "file": "weather_202612021800.geojson",
-      "forecast_time_iso": "2026-12-02T18:00",
-      "forecast_time_str": "202612021800"
-    },
     {
       "file": "weather_202612030000.geojson",
       "forecast_time_iso": "2026-12-03T00:00",
@@ -101,6 +81,26 @@
       "file": "weather_202612061800.geojson",
       "forecast_time_iso": "2026-12-06T18:00",
       "forecast_time_str": "202612061800"
+    },
+    {
+      "file": "weather_202612070000.geojson",
+      "forecast_time_iso": "2026-12-07T00:00",
+      "forecast_time_str": "202612070000"
+    },
+    {
+      "file": "weather_202612070600.geojson",
+      "forecast_time_iso": "2026-12-07T06:00",
+      "forecast_time_str": "202612070600"
+    },
+    {
+      "file": "weather_202612071200.geojson",
+      "forecast_time_iso": "2026-12-07T12:00",
+      "forecast_time_str": "202612071200"
+    },
+    {
+      "file": "weather_202612071800.geojson",
+      "forecast_time_iso": "2026-12-07T18:00",
+      "forecast_time_str": "202612071800"
     }
   ]
 }
